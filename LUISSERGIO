@@ -1,0 +1,9 @@
+ game:GetService("RunService").Heartbeat:Connect(function()
+    local hrp = game.Players.LocalPlayer.Character and game.Players.LocalPlayer.Character:FindFirstChild("HumanoidRootPart")
+    if hrp then
+        local koVel = hrp:FindFirstChild("koVel")
+        if koVel then
+            koVel:Destroy()
+        end
+    end
+end)
